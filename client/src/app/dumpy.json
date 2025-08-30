@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "title": "Kaos Oversize",
+    "descLeft": "Unisex",
+    "descRight": "Rp 120.000",
+    "imageUrl": "/images/kaos-oversize.jpg",
+    "price": 120000
+  },
+  {
+    "id": "2",
+    "title": "Hoodie Streetwear",
+    "descLeft": "Limited",
+    "descRight": "Rp 350.000",
+    "imageUrl": "/images/hoodie.jpg",
+    "price": 350000
+  },
+    {
+    "id": "3",
+    "title": "Kaos Oversize",
+    "descLeft": "Unisex",
+    "descRight": "Rp 120.000",
+    "imageUrl": "/images/kaos-oversize.jpg",
+    "price": 120000
+  },
+  {
+    "id": "4",
+    "title": "Hoodie Streetwear",
+    "descLeft": "Limited",
+    "descRight": "Rp 350.000",
+    "imageUrl": "/images/hoodie.jpg",
+    "price": 350000
+  },
+    {
+    "id": "5",
+    "title": "Kaos Oversize",
+    "descLeft": "Unisex",
+    "descRight": "Rp 120.000",
+    "imageUrl": "/images/kaos-oversize.jpg",
+    "price": 120000
+  },
+  {
+    "id": "6",
+    "title": "Hoodie Streetwear",
+    "descLeft": "Limited",
+    "descRight": "Rp 350.000",
+    "imageUrl": "/images/hoodie.jpg",
+    "price": 350000
+  }
+]
